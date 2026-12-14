@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mayank</title>
+  <meta name="description" content="Mayank — hii there, enjoying AI and building AI." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scene" aria-hidden="true"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <main>
+    <section class="top">
+      <article class="glass profile">
+        <div class="who">
+          <div class="mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="64" height="64">
+              <circle cx="32" cy="28" r="16" fill="#f4e9ff"/>
+              <path d="M12 58c2-12 10-18 20-18s18 6 20 18" fill="#f4e9ff"/>
+              <path d="M16 22l4-10 6 6 6-8 6 8 6-6 4 10" fill="none" stroke="#d946ef" stroke-width="2"/>
+              <rect x="18" y="24" width="28" height="8" rx="1" fill="#12081c"/>
+              <rect x="20" y="26" width="6" height="4" fill="#fff"/>
+              <rect x="38" y="26" width="6" height="4" fill="#fff"/>
+            </svg>
+          </div>
+          <div>
+            <p class="kicker">profile</p>
+            <h1 id="line">hii there</h1>
+          </div>
+        </div>
+        <div>
+          <p class="kicker">local time</p>
+          <p id="clock" class="clock">--:--:--</p>
+          <p id="date" class="muted"></p>
+        </div>
+      </article>
+      <a class="glass social" href="https://discord.com/users/1561708992747806721" target="_blank" rel="noopener noreferrer">
+        <img src="logos/discord.svg" alt="" width="48" height="48" />
+        <span>Discord</span>
+      </a>
+      <a class="glass social" href="https://github.com/mayankop7" target="_blank" rel="noopener noreferrer">
+        <img src="logos/github.svg" alt="" width="48" height="48" />
+        <span>GitHub</span>
+      </a>
+    </section>
+    <section class="bottom">
+      <article class="glass">
+        <h2 class="kicker center">Tools & languages</h2>
+        <ul class="skills">
+          <li><img src="logos/html5.svg" alt="" /><span>HTML</span></li>
+          <li><img src="logos/css3.svg" alt="" /><span>CSS</span></li>
+          <li><img src="logos/javascript.svg" alt="" /><span>JavaScript</span></li>
+          <li><img src="logos/python.svg" alt="" /><span>Python</span></li>
+        </ul>
+      </article>
+      <article class="glass">
+        <h2 class="kicker center">Commits</h2>
+        <div class="heat-scroll">
+          <div id="heat" role="img" aria-label="GitHub commit graph"></div>
+        </div>
+        <div class="heat-foot">
+          <p id="heat-count" class="muted">loading commits…</p>
+          <div class="legend" aria-hidden="true">
+            <span>Less</span><i class="c0"></i><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i><span>More</span>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
